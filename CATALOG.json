@@ -3,7 +3,7 @@
  "author": "Carl C. Icahn",
  "generated": "December 13, 2026",
  "total_documents": 19,
- "total_stories": 35,
+ "total_stories": 40,
  "by_folder": {
   "01-letters-and-statements": 5,
   "02-campaigns": 10,
@@ -517,6 +517,58 @@
    "sources": [
     "https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets",
     "https://sociallifemagazine.com/the-archive/the-archive-finance-carl-icahn-net-worth/"
+   ]
+  },
+  {
+   "date": "childhood",
+   "episode": "'You have no talent'",
+   "status": "Icahn's firsthand account · Ira Sohn talk",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Icahn told an Ira Sohn audience that his father once told him he had no talent.",
+   "sources": [
+    "https://www.gurufocus.com/news/134557/ira-sohn-conference-carl-icahns-favorite-stock-is-icahn-enterprises",
+    "https://www.cbsnews.com/video/the-icahn-lift"
+   ]
+  },
+  {
+   "date": "childhood",
+   "episode": "Born with a 'warrior gene'",
+   "status": "Icahn's firsthand account · HBO documentary review",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "In archival footage in the HBO film, Icahn says his mother told him he was born with some kind of warrior gene.",
+   "sources": [
+    "https://www.wealthmanagement.com/ria-news/carl-icahn-won-t-stop-till-he-gets-what-he-wants"
+   ]
+  },
+  {
+   "date": "childhood",
+   "episode": "A cantor who was a dogmatic atheist",
+   "status": "Reference entry",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "His father Michael was a sworn atheist who still served as a synagogue cantor and later worked as a substitute teacher.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carl_Icahn",
+    "https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57"
+   ]
+  },
+  {
+   "date": "1979",
+   "episode": "Naming his company after the neighborhood",
+   "status": "Princeton Alumni Weekly",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "After winning a proxy fight in 1979 he renamed the company Bayswater Realty and Capital, after his childhood neighborhood.",
+   "sources": [
+    "https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57"
+   ]
+  },
+  {
+   "date": "1950s",
+   "episode": "Librarian of the Prospect Club",
+   "status": "Princeton Alumni Weekly",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "At Princeton he was librarian of the Prospect Club, sold ads for the Daily Princetonian, and worked summers as a cabana boy and on construction.",
+   "sources": [
+    "https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57"
    ]
   }
  ]

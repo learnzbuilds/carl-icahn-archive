@@ -8,12 +8,12 @@ Episodes come from profiles, Icahn's own statements and press coverage. The stat
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**35 episodes** across 2 sections.
+**40 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories (18)](#stories)
-- [Small moments: neighbors, family, coworkers, chance meetings (17)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (22)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories
 
@@ -45,10 +45,12 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 1950s | Wiped out by businessmen at the beach | Icahn's firsthand account · HBO documentary | Working as a cabana boy, Icahn was invited to play cards by a group of businessmen who wiped him clean. He checked three poker books out of the library and came back a week later $800 richer. | [Coverage of the HBO doc](https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/) |
 | 1950s | Med school made him queasy | Reporting | He told friends the sight of sick people made him queasy and left NYU medical school, which his mother had pushed him into. | [Titans of Takeover](https://titansoftakeover.com/profiles/carl-icahn) |
 | 1950s | Paying for Princeton with poker | Reporting | Room and board were his problem; he covered part of it with poker winnings. | [Cycle Desk](https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets) · [Faster Than Normal](https://fasterthannormal.co/people/carl-icahn) |
+| 1950s | Librarian of the Prospect Club | Princeton Alumni Weekly | At Princeton he was librarian of the Prospect Club, sold ads for the Daily Princetonian, and worked summers as a cabana boy and on construction. | [Princeton Alumni Weekly](https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57) |
 | 1953 | Ivy League or nothing | Reporting | His parents would pay for college only if he got into Harvard, Yale or Princeton; he got into Princeton, and by his telling they were stunned. | [Cycle Desk](https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets) |
 | 1960 | Poker in the barracks | Reporting · figures conflict | As a private at Fort Sam Houston he kept winning at poker. Accounts of how much range from about $4,000 to $25,000. | [Cycle Desk](https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets) · [Titans of Takeover ($4,000)](https://titansoftakeover.com/profiles/carl-icahn) · [HBO doc coverage ($25,000)](https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/) |
 | 1968 | $150,000 of his own plus his uncle's $400,000 | Reporting | He had saved $150,000 by 1968 and combined it with his uncle's loan for the Exchange seat. | [Cycle Desk](https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets) · [Social Life](https://sociallifemagazine.com/the-archive/the-archive-finance-carl-icahn-net-worth/) |
 | 1979 | Uncle Elliot warns him in Miami | Book summary | Icahn met his uncle Elliot Schnall in Miami to say he would go after undervalued companies; Schnall warned him off from his own experience, and Icahn did it anyway. | [King Icahn summary (PDF)](https://cdn.bookey.app/files/pdf/book/en/king-icahn.pdf) |
+| 1979 | Naming his company after the neighborhood | Princeton Alumni Weekly | After winning a proxy fight in 1979 he renamed the company Bayswater Realty and Capital, after his childhood neighborhood. | [Princeton Alumni Weekly](https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57) |
 | 1980s | 'Smooth as a stucco bathtub' | Rival's quote · HBO documentary | T. Boone Pickens said Icahn was about as smooth as a stucco bathtub. | [Coverage of the HBO doc](https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/) |
 | 1990s–2020s | Gail's office one floor down | Profile | Gail, his former assistant, worked afternoons from a small corner office on the floor below his at the GM Building. | [Dicy Trends profile](https://www.dicytrends.com/gail-icahn-inside-the-life-of-carl-icahns-wife/) |
 | 2007 | Tennis like the Bataan death march | Wife's account · Fortune | Gail Icahn said playing tennis with her husband is like the Bataan death march. | [Fortune 2007](https://money.cnn.com/magazines/fortune/fortune_archive/2007/06/11/100060832/index2.htm) |
@@ -59,3 +61,6 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 2016-08 | Calling the EPA himself at 80 | Profile | From his oak-and-leather suite atop the GM Building, Icahn personally dialed the EPA to argue about a rule he said cost one of his companies $200 million a year. | [Faster Than Normal](https://fasterthannormal.co/people/carl-icahn) |
 | 2022 | Back to the old neighborhood on camera | Director's account | The HBO crew filmed him at breakfast with his wife and going back to the neighborhood where he grew up. | [Hollywood Reporter](https://www.hollywoodreporter.com/business/business-news/carl-icahn-documentary-director-interview-1235093414/) |
 | childhood | 'The spirit of Genghis Khan' | Family account · HBO documentary | His mother said as a child he had the spirit of Genghis Khan; his wife Gail calls him a bulldog once he sets his mind on something. | [Coverage of the HBO doc](https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/) |
+| childhood | 'You have no talent' | Icahn's firsthand account · Ira Sohn talk | Icahn told an Ira Sohn audience that his father once told him he had no talent. | [Ira Sohn talk notes (GuruFocus)](https://www.gurufocus.com/news/134557/ira-sohn-conference-carl-icahns-favorite-stock-is-icahn-enterprises) · [CBS 60 Minutes video](https://www.cbsnews.com/video/the-icahn-lift) |
+| childhood | Born with a 'warrior gene' | Icahn's firsthand account · HBO documentary review | In archival footage in the HBO film, Icahn says his mother told him he was born with some kind of warrior gene. | [WealthManagement review](https://www.wealthmanagement.com/ria-news/carl-icahn-won-t-stop-till-he-gets-what-he-wants) |
+| childhood | A cantor who was a dogmatic atheist | Reference entry | His father Michael was a sworn atheist who still served as a synagogue cantor and later worked as a substitute teacher. | [Wikipedia](https://en.wikipedia.org/wiki/Carl_Icahn) · [Princeton Alumni Weekly](https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57) |
