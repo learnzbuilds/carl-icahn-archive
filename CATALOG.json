@@ -3,7 +3,7 @@
  "author": "Carl C. Icahn",
  "generated": "December 13, 2026",
  "total_documents": 19,
- "total_stories": 31,
+ "total_stories": 35,
  "by_folder": {
   "01-letters-and-statements": 5,
   "02-campaigns": 10,
@@ -475,6 +475,48 @@
    "summary": "Gail, his former assistant, worked afternoons from a small corner office on the floor below his at the GM Building.",
    "sources": [
     "https://www.dicytrends.com/gail-icahn-inside-the-life-of-carl-icahns-wife/"
+   ]
+  },
+  {
+   "date": "1953",
+   "episode": "Ivy League or nothing",
+   "status": "Reporting",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "His parents would pay for college only if he got into Harvard, Yale or Princeton; he got into Princeton, and by his telling they were stunned.",
+   "sources": [
+    "https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets"
+   ]
+  },
+  {
+   "date": "1950s",
+   "episode": "Paying for Princeton with poker",
+   "status": "Reporting",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Room and board were his problem; he covered part of it with poker winnings.",
+   "sources": [
+    "https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets",
+    "https://fasterthannormal.co/people/carl-icahn"
+   ]
+  },
+  {
+   "date": "2016-08",
+   "episode": "Calling the EPA himself at 80",
+   "status": "Profile",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "From his oak-and-leather suite atop the GM Building, Icahn personally dialed the EPA to argue about a rule he said cost one of his companies $200 million a year.",
+   "sources": [
+    "https://fasterthannormal.co/people/carl-icahn"
+   ]
+  },
+  {
+   "date": "1968",
+   "episode": "$150,000 of his own plus his uncle's $400,000",
+   "status": "Reporting",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "He had saved $150,000 by 1968 and combined it with his uncle's loan for the Exchange seat.",
+   "sources": [
+    "https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets",
+    "https://sociallifemagazine.com/the-archive/the-archive-finance-carl-icahn-net-worth/"
    ]
   }
  ]
