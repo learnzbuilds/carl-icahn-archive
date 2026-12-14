@@ -8,12 +8,12 @@ Episodes come from profiles, Icahn's own statements and press coverage. The stat
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**24 episodes** across 2 sections.
+**31 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories (18)](#stories)
-- [Small moments: neighbors, family, coworkers, chance meetings (6)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (13)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories
 
@@ -47,4 +47,11 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 1960 | Poker in the barracks | Reporting · figures conflict | As a private at Fort Sam Houston he kept winning at poker. Accounts of how much range from about $4,000 to $25,000. | [Cycle Desk](https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets) · [Titans of Takeover ($4,000)](https://titansoftakeover.com/profiles/carl-icahn) · [HBO doc coverage ($25,000)](https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/) |
 | 1979 | Uncle Elliot warns him in Miami | Book summary | Icahn met his uncle Elliot Schnall in Miami to say he would go after undervalued companies; Schnall warned him off from his own experience, and Icahn did it anyway. | [King Icahn summary (PDF)](https://cdn.bookey.app/files/pdf/book/en/king-icahn.pdf) |
 | 1980s | 'Smooth as a stucco bathtub' | Rival's quote · HBO documentary | T. Boone Pickens said Icahn was about as smooth as a stucco bathtub. | [Coverage of the HBO doc](https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/) |
+| 1990s–2020s | Gail's office one floor down | Profile | Gail, his former assistant, worked afternoons from a small corner office on the floor below his at the GM Building. | [Dicy Trends profile](https://www.dicytrends.com/gail-icahn-inside-the-life-of-carl-icahns-wife/) |
+| 2007 | Tennis like the Bataan death march | Wife's account · Fortune | Gail Icahn said playing tennis with her husband is like the Bataan death march. | [Fortune 2007](https://money.cnn.com/magazines/fortune/fortune_archive/2007/06/11/100060832/index2.htm) |
+| 2007 | Pasta alla Icahn | Reporting · Fortune | His regular spot, Il Tinello, had Pasta alla Icahn on the menu: farfalle with tomato, onion and bacon. | [Fortune 2007](https://money.cnn.com/magazines/fortune/fortune_archive/2007/06/11/100060832/index2.htm) |
+| 2007 | Columbo at the office | Staff account · Fortune | A night owl who arrived in the early afternoon, Icahn grilled staff with philosophy-style questions; they said he reminded them of TV detective Columbo. | [Fortune 2007](https://money.cnn.com/magazines/fortune/fortune_archive/2007/06/11/100060832/index2.htm) |
+| 2007 | Standup comedy for charity | Reporting · Fortune | Icahn did standup routines at hedge fund dinners in exchange for donations to his charities. | [Fortune 2007](https://money.cnn.com/magazines/fortune/fortune_archive/2007/06/11/100060832/index2.htm) |
+| 2013 | Tim Cook comes to dinner | Wife's account · HBO documentary | In the HBO film Gail tells the story of having Apple's Tim Cook over for dinner. | [BNN Bloomberg review](https://www.bnnbloomberg.ca/carl-icahn-won-t-stop-till-he-gets-what-he-wants-1.1723579) |
+| 2022 | Back to the old neighborhood on camera | Director's account | The HBO crew filmed him at breakfast with his wife and going back to the neighborhood where he grew up. | [Hollywood Reporter](https://www.hollywoodreporter.com/business/business-news/carl-icahn-documentary-director-interview-1235093414/) |
 | childhood | 'The spirit of Genghis Khan' | Family account · HBO documentary | His mother said as a child he had the spirit of Genghis Khan; his wife Gail calls him a bulldog once he sets his mind on something. | [Coverage of the HBO doc](https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/) |
