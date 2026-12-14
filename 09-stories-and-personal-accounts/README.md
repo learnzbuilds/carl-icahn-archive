@@ -8,12 +8,12 @@ Episodes come from profiles, Icahn's own statements and press coverage. The stat
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**40 episodes** across 2 sections.
+**43 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories (18)](#stories)
-- [Small moments: neighbors, family, coworkers, chance meetings (22)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (25)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories
 
@@ -46,6 +46,8 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 1950s | Med school made him queasy | Reporting | He told friends the sight of sick people made him queasy and left NYU medical school, which his mother had pushed him into. | [Titans of Takeover](https://titansoftakeover.com/profiles/carl-icahn) |
 | 1950s | Paying for Princeton with poker | Reporting | Room and board were his problem; he covered part of it with poker winnings. | [Cycle Desk](https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets) · [Faster Than Normal](https://fasterthannormal.co/people/carl-icahn) |
 | 1950s | Librarian of the Prospect Club | Princeton Alumni Weekly | At Princeton he was librarian of the Prospect Club, sold ads for the Daily Princetonian, and worked summers as a cabana boy and on construction. | [Princeton Alumni Weekly](https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57) |
+| 1950s | Cabana boy at the Malibu Beach Club | Icahn's firsthand account | His father paid Princeton tuition but not room and board, so Icahn took a summer cabana-boy job at the Malibu Beach Club. | [Business Insider](https://www.businessinsider.in/carl-icahn-told-a-story-about-his-dad-that-always-makes-him-tear-up/articleshow/47151550.cms) |
+| 1950s | $10,000 from poker, and no one asked | Icahn's firsthand account | He left college with about $10,000 from poker and says he still doesn't know why his parents never asked where it came from. Another figure for his winnings is flagged in earlier rows. | [Business Insider](https://www.businessinsider.in/carl-icahn-told-a-story-about-his-dad-that-always-makes-him-tear-up/articleshow/47151550.cms) |
 | 1953 | Ivy League or nothing | Reporting | His parents would pay for college only if he got into Harvard, Yale or Princeton; he got into Princeton, and by his telling they were stunned. | [Cycle Desk](https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets) |
 | 1960 | Poker in the barracks | Reporting · figures conflict | As a private at Fort Sam Houston he kept winning at poker. Accounts of how much range from about $4,000 to $25,000. | [Cycle Desk](https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets) · [Titans of Takeover ($4,000)](https://titansoftakeover.com/profiles/carl-icahn) · [HBO doc coverage ($25,000)](https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/) |
 | 1968 | $150,000 of his own plus his uncle's $400,000 | Reporting | He had saved $150,000 by 1968 and combined it with his uncle's loan for the Exchange seat. | [Cycle Desk](https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets) · [Social Life](https://sociallifemagazine.com/the-archive/the-archive-finance-carl-icahn-net-worth/) |
@@ -64,3 +66,4 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | childhood | 'You have no talent' | Icahn's firsthand account · Ira Sohn talk | Icahn told an Ira Sohn audience that his father once told him he had no talent. | [Ira Sohn talk notes (GuruFocus)](https://www.gurufocus.com/news/134557/ira-sohn-conference-carl-icahns-favorite-stock-is-icahn-enterprises) · [CBS 60 Minutes video](https://www.cbsnews.com/video/the-icahn-lift) |
 | childhood | Born with a 'warrior gene' | Icahn's firsthand account · HBO documentary review | In archival footage in the HBO film, Icahn says his mother told him he was born with some kind of warrior gene. | [WealthManagement review](https://www.wealthmanagement.com/ria-news/carl-icahn-won-t-stop-till-he-gets-what-he-wants) |
 | childhood | A cantor who was a dogmatic atheist | Reference entry | His father Michael was a sworn atheist who still served as a synagogue cantor and later worked as a substitute teacher. | [Wikipedia](https://en.wikipedia.org/wiki/Carl_Icahn) · [Princeton Alumni Weekly](https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57) |
+| late 1970s | 'Here, explain to me what you do' | Icahn's firsthand account · Wall Street Week | Visiting his parents in Florida, his father finally handed him a yellow notepad and asked him to explain his work; Icahn hugged him and still tears up telling it. | [Business Insider](https://www.businessinsider.in/carl-icahn-told-a-story-about-his-dad-that-always-makes-him-tear-up/articleshow/47151550.cms) |

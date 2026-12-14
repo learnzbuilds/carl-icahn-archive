@@ -3,7 +3,7 @@
  "author": "Carl C. Icahn",
  "generated": "December 13, 2026",
  "total_documents": 19,
- "total_stories": 40,
+ "total_stories": 43,
  "by_folder": {
   "01-letters-and-statements": 5,
   "02-campaigns": 10,
@@ -569,6 +569,36 @@
    "summary": "At Princeton he was librarian of the Prospect Club, sold ads for the Daily Princetonian, and worked summers as a cabana boy and on construction.",
    "sources": [
     "https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57"
+   ]
+  },
+  {
+   "date": "late 1970s",
+   "episode": "'Here, explain to me what you do'",
+   "status": "Icahn's firsthand account · Wall Street Week",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Visiting his parents in Florida, his father finally handed him a yellow notepad and asked him to explain his work; Icahn hugged him and still tears up telling it.",
+   "sources": [
+    "https://www.businessinsider.in/carl-icahn-told-a-story-about-his-dad-that-always-makes-him-tear-up/articleshow/47151550.cms"
+   ]
+  },
+  {
+   "date": "1950s",
+   "episode": "Cabana boy at the Malibu Beach Club",
+   "status": "Icahn's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "His father paid Princeton tuition but not room and board, so Icahn took a summer cabana-boy job at the Malibu Beach Club.",
+   "sources": [
+    "https://www.businessinsider.in/carl-icahn-told-a-story-about-his-dad-that-always-makes-him-tear-up/articleshow/47151550.cms"
+   ]
+  },
+  {
+   "date": "1950s",
+   "episode": "$10,000 from poker, and no one asked",
+   "status": "Icahn's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "He left college with about $10,000 from poker and says he still doesn't know why his parents never asked where it came from. Another figure for his winnings is flagged in earlier rows.",
+   "sources": [
+    "https://www.businessinsider.in/carl-icahn-told-a-story-about-his-dad-that-always-makes-him-tear-up/articleshow/47151550.cms"
    ]
   }
  ]

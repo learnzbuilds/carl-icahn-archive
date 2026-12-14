@@ -5,12 +5,12 @@ A structured Markdown index of Carl Icahn's public record: open letters to board
 ## Browse the archive
 
 - [Catalog](CATALOG.md) for every indexed talk, letter, interview and book.
-- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 40 episodes with verification status and sources.
+- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 43 episodes with verification status and sources.
 
 ## Archive statistics
 
 - **Indexed documents:** 19 Markdown files with YAML frontmatter
-- **Stories:** 40 sourced episodes
+- **Stories:** 43 sourced episodes
 - **Time span:** 1957–2024
 - **Machine-readable index:** [`CATALOG.json`](CATALOG.json) and [`CATALOG.md`](CATALOG.md)
 
@@ -21,7 +21,7 @@ A structured Markdown index of Carl Icahn's public record: open letters to board
 | [`01-letters-and-statements/`](01-letters-and-statements/) | Open Letters and Statements | 5 |
 | [`02-campaigns/`](02-campaigns/) | Activist Campaigns | 10 |
 | [`03-profiles-and-film/`](03-profiles-and-film/) | Profiles, Film and Writing About Icahn | 4 |
-| [`09-stories-and-personal-accounts/`](09-stories-and-personal-accounts/) | Stories and Personal Accounts | 40 stories |
+| [`09-stories-and-personal-accounts/`](09-stories-and-personal-accounts/) | Stories and Personal Accounts | 43 stories |
 
 ## Metadata schema (YAML frontmatter)
 
