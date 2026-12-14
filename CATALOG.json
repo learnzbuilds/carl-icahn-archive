@@ -3,7 +3,7 @@
  "author": "Carl C. Icahn",
  "generated": "December 13, 2026",
  "total_documents": 19,
- "total_stories": 18,
+ "total_stories": 24,
  "by_folder": {
   "01-letters-and-statements": 5,
   "02-campaigns": 10,
@@ -343,6 +343,68 @@
    "summary": "His Foundation for a Greater Opportunity built charter schools in New York; Icahn Stadium on Randall's Island bears his name.",
    "sources": [
     "https://abc17news.com/?p=1274973"
+   ]
+  },
+  {
+   "date": "1950s",
+   "episode": "Wiped out by businessmen at the beach",
+   "status": "Icahn's firsthand account · HBO documentary",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Working as a cabana boy, Icahn was invited to play cards by a group of businessmen who wiped him clean. He checked three poker books out of the library and came back a week later $800 richer.",
+   "sources": [
+    "https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/"
+   ]
+  },
+  {
+   "date": "1960",
+   "episode": "Poker in the barracks",
+   "status": "Reporting · figures conflict",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "As a private at Fort Sam Houston he kept winning at poker. Accounts of how much range from about $4,000 to $25,000.",
+   "sources": [
+    "https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets",
+    "https://titansoftakeover.com/profiles/carl-icahn",
+    "https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/"
+   ]
+  },
+  {
+   "date": "1950s",
+   "episode": "Med school made him queasy",
+   "status": "Reporting",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "He told friends the sight of sick people made him queasy and left NYU medical school, which his mother had pushed him into.",
+   "sources": [
+    "https://titansoftakeover.com/profiles/carl-icahn"
+   ]
+  },
+  {
+   "date": "childhood",
+   "episode": "'The spirit of Genghis Khan'",
+   "status": "Family account · HBO documentary",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "His mother said as a child he had the spirit of Genghis Khan; his wife Gail calls him a bulldog once he sets his mind on something.",
+   "sources": [
+    "https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/"
+   ]
+  },
+  {
+   "date": "1979",
+   "episode": "Uncle Elliot warns him in Miami",
+   "status": "Book summary",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Icahn met his uncle Elliot Schnall in Miami to say he would go after undervalued companies; Schnall warned him off from his own experience, and Icahn did it anyway.",
+   "sources": [
+    "https://cdn.bookey.app/files/pdf/book/en/king-icahn.pdf"
+   ]
+  },
+  {
+   "date": "1980s",
+   "episode": "'Smooth as a stucco bathtub'",
+   "status": "Rival's quote · HBO documentary",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "T. Boone Pickens said Icahn was about as smooth as a stucco bathtub.",
+   "sources": [
+    "https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/"
    ]
   }
  ]

@@ -8,11 +8,12 @@ Episodes come from profiles, Icahn's own statements and press coverage. The stat
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**18 episodes** across 1 sections.
+**24 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories (18)](#stories)
+- [Small moments: neighbors, family, coworkers, chance meetings (6)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories
 
@@ -36,3 +37,14 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 2023-05 | A 20% drop and a prosecutors' inquiry | Reporting | IEP fell as much as 20% after disclosing that federal prosecutors had asked for information. | [Fortune](https://fortune.com/2023/05/10/carl-icahn-stock-falls-federal-prosecutors-short-seller-hindenburg/) |
 | 2023-08 | Halving the dividend | Reporting | IEP cut its payout in half and pledged to stick to its knitting; Icahn's wealth fell $2.7 billion that day. | [Fortune](https://fortune.com/2023/08/04/carl-icahn-slams-hindenburg-short-seller-report-as-his-firm-halves-dividend-wealth-falls/) |
 | 2023-08 | Too bearish for too long | Firsthand statement | Icahn conceded that activism made money but oversized short hedges from a bearish market view swamped the gains. | [Icahn letter](https://seekingalpha.com/pr/19422358-carl-c-icahn) |
+
+## Small moments: neighbors, family, coworkers, chance meetings
+
+| Date | Episode | Verification status | Summary | Source |
+| --- | --- | --- | --- | --- |
+| 1950s | Wiped out by businessmen at the beach | Icahn's firsthand account · HBO documentary | Working as a cabana boy, Icahn was invited to play cards by a group of businessmen who wiped him clean. He checked three poker books out of the library and came back a week later $800 richer. | [Coverage of the HBO doc](https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/) |
+| 1950s | Med school made him queasy | Reporting | He told friends the sight of sick people made him queasy and left NYU medical school, which his mother had pushed him into. | [Titans of Takeover](https://titansoftakeover.com/profiles/carl-icahn) |
+| 1960 | Poker in the barracks | Reporting · figures conflict | As a private at Fort Sam Houston he kept winning at poker. Accounts of how much range from about $4,000 to $25,000. | [Cycle Desk](https://cycledesk.substack.com/p/carl-icahn-and-the-decade-of-bets) · [Titans of Takeover ($4,000)](https://titansoftakeover.com/profiles/carl-icahn) · [HBO doc coverage ($25,000)](https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/) |
+| 1979 | Uncle Elliot warns him in Miami | Book summary | Icahn met his uncle Elliot Schnall in Miami to say he would go after undervalued companies; Schnall warned him off from his own experience, and Icahn did it anyway. | [King Icahn summary (PDF)](https://cdn.bookey.app/files/pdf/book/en/king-icahn.pdf) |
+| 1980s | 'Smooth as a stucco bathtub' | Rival's quote · HBO documentary | T. Boone Pickens said Icahn was about as smooth as a stucco bathtub. | [Coverage of the HBO doc](https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/) |
+| childhood | 'The spirit of Genghis Khan' | Family account · HBO documentary | His mother said as a child he had the spirit of Genghis Khan; his wife Gail calls him a bulldog once he sets his mind on something. | [Coverage of the HBO doc](https://dailyuknews.com/us-news/new-hbo-doc-tracks-the-rise-billionaire-investor-carl-icahn-from-his-roots-playing-poker-in-queens/) |

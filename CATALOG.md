@@ -2,7 +2,7 @@
 
 [Repository overview](README.md)
 
-19 indexed documents and 18 stories. Generated December 13, 2026.
+19 indexed documents and 24 stories. Generated December 13, 2026.
 
 ## Open Letters and Statements (5)
 
@@ -38,6 +38,6 @@
 | 2023-05-02 | [Hindenburg Research report on Icahn Enterprises](03-profiles-and-film/2023-05-02-hindenburg-research-report-on-icahn-enterprises.md) | profile | [Fortune](https://fortune.com/2023/05/02/short-seller-hindenburg-targets-carl-icahn-gautam-adani-jack-dorsey/) |
 | 2024-08-19 | [SEC settlement over undisclosed share pledges](03-profiles-and-film/2024-08-19-sec-settlement-over-undisclosed-share-pledges.md) | profile | [CNN Fast Facts (KTVZ)](https://ktvz.com/?p=1296294) |
 
-## Stories (18)
+## Stories (24)
 
 See [09-stories-and-personal-accounts/README.md](09-stories-and-personal-accounts/README.md).
