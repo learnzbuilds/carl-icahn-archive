@@ -1,0 +1,349 @@
+{
+ "name": "Carl Icahn Archive",
+ "author": "Carl C. Icahn",
+ "generated": "December 13, 2026",
+ "total_documents": 19,
+ "total_stories": 18,
+ "by_folder": {
+  "01-letters-and-statements": 5,
+  "02-campaigns": 10,
+  "03-profiles-and-film": 4
+ },
+ "documents": [
+  {
+   "title": "Senior thesis: The Problem of Formulating an Adequate Explication of the Empiricist Criterion of Meaning (Princeton)",
+   "date": "1957-04-01",
+   "category": "thesis",
+   "source": "Wikipedia",
+   "url": "https://EN.wikipedia.com/wiki/Carl_Icahn",
+   "path": "01-letters-and-statements/1957-04-01-senior-thesis-the-problem-of-formulating-an-adequate-explication-of-the-empirici.md"
+  },
+  {
+   "title": "Tappan",
+   "date": "1978-01-01",
+   "category": "campaign",
+   "source": "EN.wikipedia.com",
+   "url": "https://EN.wikipedia.com/wiki/Carl_Icahn",
+   "path": "02-campaigns/1978-01-01-tappan.md"
+  },
+  {
+   "title": "ACF Industries and Phillips Petroleum",
+   "date": "1985-01-01",
+   "category": "campaign",
+   "source": "EN.wikipedia.com",
+   "url": "https://EN.wikipedia.com/wiki/Carl_Icahn",
+   "path": "02-campaigns/1985-01-01-acf-industries-and-phillips-petroleum.md"
+  },
+  {
+   "title": "TWA takeover",
+   "date": "1985-08-01",
+   "category": "campaign",
+   "source": "paw.princeton.edu",
+   "url": "https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57",
+   "path": "02-campaigns/1985-08-01-twa-takeover.md"
+  },
+  {
+   "title": "Portrait of a takeover artist (Princeton Alumni Weekly)",
+   "date": "1985-11-01",
+   "category": "profile",
+   "source": "Princeton Alumni Weekly",
+   "url": "https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57",
+   "path": "03-profiles-and-film/1985-11-01-portrait-of-a-takeover-artist-princeton-alumni-weekly.md"
+  },
+  {
+   "title": "Texaco",
+   "date": "1988-06-01",
+   "category": "campaign",
+   "source": "kvia.com",
+   "url": "https://kvia.com/cnn-national/2024/08/21/carl-icahn-fast-facts-3/",
+   "path": "02-campaigns/1988-06-01-texaco.md"
+  },
+  {
+   "title": "Mylan Laboratories",
+   "date": "2004-11-19",
+   "category": "campaign",
+   "source": "kvia.com",
+   "url": "https://kvia.com/?p=1276800",
+   "path": "02-campaigns/2004-11-19-mylan-laboratories.md"
+  },
+  {
+   "title": "Blockbuster",
+   "date": "2005-01-01",
+   "category": "campaign",
+   "source": "ktvz.com",
+   "url": "https://ktvz.com/?p=784033",
+   "path": "02-campaigns/2005-01-01-blockbuster.md"
+  },
+  {
+   "title": "Letter to Time Warner shareholders",
+   "date": "2005-10-01",
+   "category": "letter",
+   "source": "CNN Fast Facts (KVIA)",
+   "url": "https://kvia.com/?p=1276800",
+   "path": "01-letters-and-statements/2005-10-01-letter-to-time-warner-shareholders.md"
+  },
+  {
+   "title": "Netflix",
+   "date": "2013-10-01",
+   "category": "campaign",
+   "source": "krdo.com",
+   "url": "https://krdo.com/news/national-world/cnn-national/2022/01/27/carl-icahn-fast-facts-2/",
+   "path": "02-campaigns/2013-10-01-netflix.md"
+  },
+  {
+   "title": "Letter to Tim Cook proposing a $150 billion Apple buyback",
+   "date": "2013-10-23",
+   "category": "letter",
+   "source": "CNN Fast Facts (KRDO)",
+   "url": "https://krdo.com/news/national-world/cnn-national/2022/01/27/carl-icahn-fast-facts-2/",
+   "path": "01-letters-and-statements/2013-10-23-letter-to-tim-cook-proposing-a-150-billion-apple-buyback.md"
+  },
+  {
+   "title": "Trump Taj Mahal",
+   "date": "2016-10-01",
+   "category": "campaign",
+   "source": "krdo.com",
+   "url": "https://krdo.com/news/national-world/cnn-national/2022/01/27/carl-icahn-fast-facts-2/",
+   "path": "02-campaigns/2016-10-01-trump-taj-mahal.md"
+  },
+  {
+   "title": "Herbalife exit",
+   "date": "2021-01-03",
+   "category": "campaign",
+   "source": "krdo.com",
+   "url": "https://krdo.com/news/national-world/cnn-national/2022/01/27/carl-icahn-fast-facts-2/",
+   "path": "02-campaigns/2021-01-03-herbalife-exit.md"
+  },
+  {
+   "title": "Icahn: The Restless Billionaire (HBO)",
+   "date": "2022-02-15",
+   "category": "film",
+   "source": "CNN Fast Facts (KRDO)",
+   "url": "https://krdo.com/news/national-world/cnn-national/2022/01/27/carl-icahn-fast-facts-2/",
+   "path": "03-profiles-and-film/2022-02-15-icahn-the-restless-billionaire-hbo.md"
+  },
+  {
+   "title": "Hindenburg Research report on Icahn Enterprises",
+   "date": "2023-05-02",
+   "category": "profile",
+   "source": "Fortune",
+   "url": "https://fortune.com/2023/05/02/short-seller-hindenburg-targets-carl-icahn-gautam-adani-jack-dorsey/",
+   "path": "03-profiles-and-film/2023-05-02-hindenburg-research-report-on-icahn-enterprises.md"
+  },
+  {
+   "title": "Icahn Enterprises responds to Hindenburg",
+   "date": "2023-05-10",
+   "category": "statement",
+   "source": "PR Newswire via Yahoo",
+   "url": "https://finance.yahoo.com/news/icahn-enterprises-responds-self-serving-150000648.html",
+   "path": "01-letters-and-statements/2023-05-10-icahn-enterprises-responds-to-hindenburg.md"
+  },
+  {
+   "title": "Letter on the 'reset' at Icahn Enterprises",
+   "date": "2023-08-04",
+   "category": "letter",
+   "source": "Seeking Alpha press release",
+   "url": "https://seekingalpha.com/pr/19422358-carl-c-icahn",
+   "path": "01-letters-and-statements/2023-08-04-letter-on-the-reset-at-icahn-enterprises.md"
+  },
+  {
+   "title": "Illumina",
+   "date": "2023-10-17",
+   "category": "campaign",
+   "source": "ktvz.com",
+   "url": "https://ktvz.com/?p=1296294",
+   "path": "02-campaigns/2023-10-17-illumina.md"
+  },
+  {
+   "title": "SEC settlement over undisclosed share pledges",
+   "date": "2024-08-19",
+   "category": "profile",
+   "source": "CNN Fast Facts (KTVZ)",
+   "url": "https://ktvz.com/?p=1296294",
+   "path": "03-profiles-and-film/2024-08-19-sec-settlement-over-undisclosed-share-pledges.md"
+  }
+ ],
+ "stories": [
+  {
+   "date": "1936-02-16",
+   "episode": "Born in Brooklyn to a cantor and a teacher",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "Icahn grew up in Far Rockaway, Queens; his father was a synagogue cantor and his mother a schoolteacher.",
+   "sources": [
+    "https://www.wral.com/archive/17331394/",
+    "https://businessinsider.in/The-Fabulous-Life-Of-Carl-Icahn-Investing-King-And-Bill-Ackmans-Nemesis/Texaco/slideshow/21416066.cms"
+   ]
+  },
+  {
+   "date": "1953",
+   "episode": "First from Far Rockaway High to Princeton",
+   "status": "Magazine profile",
+   "group": "Stories",
+   "summary": "Icahn was the first student from his high school admitted to Princeton, where classmates remembered him as a sharp chess player.",
+   "sources": [
+    "https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57"
+   ]
+  },
+  {
+   "date": "1957–1960",
+   "episode": "Medical school, then the Army",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "He left NYU medical school and did a brief stint in the Army before Wall Street.",
+   "sources": [
+    "https://kesq.com/?p=817454"
+   ]
+  },
+  {
+   "date": "1961",
+   "episode": "Starting as a Dreyfus broker",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "Icahn joined Dreyfus & Co. in 1961, then ran options desks at Tessel, Patrick and Gruntal.",
+   "sources": [
+    "https://abc17news.com/?p=1274973"
+   ]
+  },
+  {
+   "date": "1968",
+   "episode": "Uncle Elliot's $400,000",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "His uncle M. Elliot Schnall lent him $400,000 to buy a New York Stock Exchange seat and start Icahn & Co.",
+   "sources": [
+    "https://www.wral.com/archive/17331394/"
+   ]
+  },
+  {
+   "date": "1978",
+   "episode": "Tappan, the first raid",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "His first takeover attempt forced Tappan's sale to Electrolux and doubled his stake.",
+   "sources": [
+    "https://EN.wikipedia.com/wiki/Carl_Icahn"
+   ]
+  },
+  {
+   "date": "1980s",
+   "episode": "'If you need a friend, get a dog'",
+   "status": "Reported account",
+   "group": "Stories",
+   "summary": "Icahn met Oliver Stone during research for Wall Street and supplied Gordon Gekko's line.",
+   "sources": [
+    "https://www.wral.com/archive/17331394/"
+   ]
+  },
+  {
+   "date": "1985",
+   "episode": "Winning TWA through the unions",
+   "status": "Magazine profile",
+   "group": "Stories",
+   "summary": "Icahn offered TWA's unions 20% of the stock and profits for concessions, the turning point that gave him the airline.",
+   "sources": [
+    "https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57"
+   ]
+  },
+  {
+   "date": "1993",
+   "episode": "Leaving TWA owed $190 million",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "When TWA emerged from bankruptcy Icahn resigned as chairman, with the airline owing him $190 million.",
+   "sources": [
+    "https://ktvz.com/?p=1296294"
+   ]
+  },
+  {
+   "date": "1980s",
+   "episode": "Greenmail",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "Critics accused him of greenmail, forcing targets to buy back his stake at a premium.",
+   "sources": [
+    "https://abc17news.com/?p=1274973"
+   ]
+  },
+  {
+   "date": "2013",
+   "episode": "Dinner with Tim Cook, then a public letter",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "After dining with Cook, Icahn published a letter pressing for a $150 billion buyback.",
+   "sources": [
+    "https://krdo.com/news/national-world/cnn-national/2022/01/27/carl-icahn-fast-facts-2/"
+   ]
+  },
+  {
+   "date": "2017",
+   "episode": "Adviser to a president, and a subpoena",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "IEP disclosed it was cooperating with a federal inquiry into Icahn's role as a regulatory adviser to President Trump.",
+   "sources": [
+    "https://krdo.com/news/national-world/cnn-national/2022/01/27/carl-icahn-fast-facts-2/"
+   ]
+  },
+  {
+   "date": "2021-01",
+   "episode": "Ending the Herbalife saga",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "Years after his public fight with Bill Ackman over Herbalife, Icahn sold about $600 million of shares back to the company.",
+   "sources": [
+    "https://krdo.com/news/national-world/cnn-national/2022/01/27/carl-icahn-fast-facts-2/"
+   ]
+  },
+  {
+   "date": "2023-05",
+   "episode": "'Blitzkrieg Research'",
+   "status": "Firsthand statement · reporting",
+   "group": "Stories",
+   "summary": "Answering Hindenburg's short, Icahn said the firm would be better named Blitzkrieg Research.",
+   "sources": [
+    "https://dc.fortune.com/2023/05/12/hindenburg-carl-icahn-short-seller-campaign"
+   ]
+  },
+  {
+   "date": "2023-05",
+   "episode": "A 20% drop and a prosecutors' inquiry",
+   "status": "Reporting",
+   "group": "Stories",
+   "summary": "IEP fell as much as 20% after disclosing that federal prosecutors had asked for information.",
+   "sources": [
+    "https://fortune.com/2023/05/10/carl-icahn-stock-falls-federal-prosecutors-short-seller-hindenburg/"
+   ]
+  },
+  {
+   "date": "2023-08",
+   "episode": "Halving the dividend",
+   "status": "Reporting",
+   "group": "Stories",
+   "summary": "IEP cut its payout in half and pledged to stick to its knitting; Icahn's wealth fell $2.7 billion that day.",
+   "sources": [
+    "https://fortune.com/2023/08/04/carl-icahn-slams-hindenburg-short-seller-report-as-his-firm-halves-dividend-wealth-falls/"
+   ]
+  },
+  {
+   "date": "2023-08",
+   "episode": "Too bearish for too long",
+   "status": "Firsthand statement",
+   "group": "Stories",
+   "summary": "Icahn conceded that activism made money but oversized short hedges from a bearish market view swamped the gains.",
+   "sources": [
+    "https://seekingalpha.com/pr/19422358-carl-c-icahn"
+   ]
+  },
+  {
+   "date": "2000s",
+   "episode": "Icahn Charter Schools and the stadium",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "His Foundation for a Greater Opportunity built charter schools in New York; Icahn Stadium on Randall's Island bears his name.",
+   "sources": [
+    "https://abc17news.com/?p=1274973"
+   ]
+  }
+ ]
+}

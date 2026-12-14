@@ -1,0 +1,38 @@
+# Carl Icahn Archive: stories, recollections and personal accounts
+
+[Archive catalog](../CATALOG.md) · [Repository overview](../README.md)
+
+## Reading the evidence
+
+Episodes come from profiles, Icahn's own statements and press coverage. The status column marks firsthand statements.
+
+Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
+
+**18 episodes** across 1 sections.
+
+## Sections
+
+- [Stories (18)](#stories)
+
+## Stories
+
+| Date | Episode | Verification status | Summary | Source |
+| --- | --- | --- | --- | --- |
+| 1936-02-16 | Born in Brooklyn to a cantor and a teacher | Reference entry | Icahn grew up in Far Rockaway, Queens; his father was a synagogue cantor and his mother a schoolteacher. | [CNN Fast Facts (WRAL)](https://www.wral.com/archive/17331394/) · [Business Insider](https://businessinsider.in/The-Fabulous-Life-Of-Carl-Icahn-Investing-King-And-Bill-Ackmans-Nemesis/Texaco/slideshow/21416066.cms) |
+| 1953 | First from Far Rockaway High to Princeton | Magazine profile | Icahn was the first student from his high school admitted to Princeton, where classmates remembered him as a sharp chess player. | [Princeton Alumni Weekly](https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57) |
+| 1957–1960 | Medical school, then the Army | Reference entry | He left NYU medical school and did a brief stint in the Army before Wall Street. | [CNN Fast Facts (KESQ)](https://kesq.com/?p=817454) |
+| 1961 | Starting as a Dreyfus broker | Reference entry | Icahn joined Dreyfus & Co. in 1961, then ran options desks at Tessel, Patrick and Gruntal. | [CNN Fast Facts (ABC17)](https://abc17news.com/?p=1274973) |
+| 1968 | Uncle Elliot's $400,000 | Reference entry | His uncle M. Elliot Schnall lent him $400,000 to buy a New York Stock Exchange seat and start Icahn & Co. | [CNN Fast Facts (WRAL)](https://www.wral.com/archive/17331394/) |
+| 1978 | Tappan, the first raid | Reference entry | His first takeover attempt forced Tappan's sale to Electrolux and doubled his stake. | [Wikipedia](https://EN.wikipedia.com/wiki/Carl_Icahn) |
+| 1980s | 'If you need a friend, get a dog' | Reported account | Icahn met Oliver Stone during research for Wall Street and supplied Gordon Gekko's line. | [CNN Fast Facts (WRAL)](https://www.wral.com/archive/17331394/) |
+| 1980s | Greenmail | Reference entry | Critics accused him of greenmail, forcing targets to buy back his stake at a premium. | [CNN Fast Facts (ABC17)](https://abc17news.com/?p=1274973) |
+| 1985 | Winning TWA through the unions | Magazine profile | Icahn offered TWA's unions 20% of the stock and profits for concessions, the turning point that gave him the airline. | [Princeton Alumni Weekly](https://paw.princeton.edu/article/portrait-takeover-artist-controversial-corporate-raider-carl-c-icahn-57) |
+| 1993 | Leaving TWA owed $190 million | Reference entry | When TWA emerged from bankruptcy Icahn resigned as chairman, with the airline owing him $190 million. | [CNN Fast Facts (KTVZ)](https://ktvz.com/?p=1296294) |
+| 2000s | Icahn Charter Schools and the stadium | Reference entry | His Foundation for a Greater Opportunity built charter schools in New York; Icahn Stadium on Randall's Island bears his name. | [CNN Fast Facts (ABC17)](https://abc17news.com/?p=1274973) |
+| 2013 | Dinner with Tim Cook, then a public letter | Reference entry | After dining with Cook, Icahn published a letter pressing for a $150 billion buyback. | [CNN Fast Facts (KRDO)](https://krdo.com/news/national-world/cnn-national/2022/01/27/carl-icahn-fast-facts-2/) |
+| 2017 | Adviser to a president, and a subpoena | Reference entry | IEP disclosed it was cooperating with a federal inquiry into Icahn's role as a regulatory adviser to President Trump. | [CNN Fast Facts (KRDO)](https://krdo.com/news/national-world/cnn-national/2022/01/27/carl-icahn-fast-facts-2/) |
+| 2021-01 | Ending the Herbalife saga | Reference entry | Years after his public fight with Bill Ackman over Herbalife, Icahn sold about $600 million of shares back to the company. | [CNN Fast Facts (KRDO)](https://krdo.com/news/national-world/cnn-national/2022/01/27/carl-icahn-fast-facts-2/) |
+| 2023-05 | 'Blitzkrieg Research' | Firsthand statement · reporting | Answering Hindenburg's short, Icahn said the firm would be better named Blitzkrieg Research. | [Fortune](https://dc.fortune.com/2023/05/12/hindenburg-carl-icahn-short-seller-campaign) |
+| 2023-05 | A 20% drop and a prosecutors' inquiry | Reporting | IEP fell as much as 20% after disclosing that federal prosecutors had asked for information. | [Fortune](https://fortune.com/2023/05/10/carl-icahn-stock-falls-federal-prosecutors-short-seller-hindenburg/) |
+| 2023-08 | Halving the dividend | Reporting | IEP cut its payout in half and pledged to stick to its knitting; Icahn's wealth fell $2.7 billion that day. | [Fortune](https://fortune.com/2023/08/04/carl-icahn-slams-hindenburg-short-seller-report-as-his-firm-halves-dividend-wealth-falls/) |
+| 2023-08 | Too bearish for too long | Firsthand statement | Icahn conceded that activism made money but oversized short hedges from a bearish market view swamped the gains. | [Icahn letter](https://seekingalpha.com/pr/19422358-carl-c-icahn) |
